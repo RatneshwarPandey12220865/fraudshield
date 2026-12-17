@@ -1,0 +1,33 @@
+# Web / API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+email-validator>=2.1
+python-multipart>=0.0.9
+
+# Database
+SQLAlchemy>=2.0.30
+alembic>=1.13
+psycopg[binary]>=3.1
+
+# Auth
+PyJWT>=2.8
+bcrypt>=4.1
+
+# Background jobs
+celery>=5.4
+redis>=5.0
+
+# ML
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.0
+shap>=0.45
+joblib>=1.4
+mlflow-skinny>=2.14   # optional: only used when MLFLOW_TRACKING_URI is set
+
+# Tools / tests
+httpx>=0.27
+pytest>=8.2
